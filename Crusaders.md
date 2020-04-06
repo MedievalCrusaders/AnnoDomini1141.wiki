@@ -8,3 +8,6 @@
 * Count Robert of Normandy
 * Baldwin of Boulogne
 * Count Stephen of Blois
+* Robert Guiscard
+* Robert Borsa
+* Tancred
