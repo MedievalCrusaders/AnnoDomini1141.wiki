@@ -11,3 +11,4 @@
 * Robert Guiscard
 * Robert Borsa
 * Tancred
+* Raoul III de Créquy
