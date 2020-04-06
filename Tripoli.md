@@ -9,10 +9,10 @@
 * La Colée
 * Mont Ferrand
 * Tortosa
-* Toklé (CHECK)
+* Toklé
 * Rafanée
 * Tuban
-* Crac des Chevaliers
+* [Crac des Chevaliers](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Crac-des-Chevaliers)
 * Ruad
 * Castel Blanc
 * Fontaines
