@@ -19,7 +19,7 @@
 * [Danishmend Beylik](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/DanishmendBeylik)
 * [Shah-Armens Beylik](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Shah-ArmensBeylik)
 
-### Minor fations
+### Minor factions
 * [Emirate of Shayzar](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Shayzar)
 * [Hospitallers](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Hospitallers)
 * [Templars](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Templars)
