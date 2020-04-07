@@ -13,6 +13,21 @@
 * [Fatimid Caliphate](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/FatimidCaliphate)
 * [Abassid Caliphate](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/AbassidCaliphate)
 * [Emirate of Alep](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/EmirateofAlep)
+* [Emirate of Mosul](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/EmirateofMosul)
+* [Emirate of Damas](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/EmirateofDamas)
+* [Sultanate of Rum](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/SultanateofRum)
+
+### Minor fations
+
+* [Emirate of Shayzar](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Shayzar)
+* [Hospiatallers](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Hospitallers)
+* [Templars](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Templars)
+* [Haschaschîns](https://github.com/MedievalCrusaders/AnnoDomini1141/wiki/Haschaschîns)
+
+
+
+
+
 
 
 
