@@ -1,5 +1,7 @@
 # County of Edessa
 
+![Map of Edessa](https://github.com/MedievalCrusaders/AnnoDomini1141/blob/master/References/Maps/Edessa.png)
+
 ## Settlements
 * Albistan
 * Babalu
